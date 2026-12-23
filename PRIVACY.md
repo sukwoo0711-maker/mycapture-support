@@ -1,6 +1,6 @@
 # MyCapture 개인정보처리방침
 
-시행일: 2026-11-16
+시행일: 2026-12-23
 
 MyCapture는 화면 캡처, 주석 편집, OCR, 번역, 영역 녹화를 사용자 PC 안에서 처리하는 데스크톱 앱이며 Microsoft Store로 배포합니다.
 
@@ -12,7 +12,7 @@ MyCapture 개발자는 사용자의 개인정보, 캡처 내용, 사용 기록�
 
 다음 정보는 사용자 PC에만 저장되며, 사용자가 아래의 네트워크 기능을 직접 실행하지 않는 한 외부로 보내지 않습니다.
 
-- **캡처 데이터**: 캡처 이미지와 녹화 영상, 썸네일, 주석과 편집 기록, 로컬 OCR로 인식한 텍스트
+- **캡처 데이터**: 캡처 이미지와 녹화 영상(시스템 소리 녹음을 켠 경우 컴퓨터에서 나는 소리 포함), 썸네일, 주석과 편집 기록, 로컬 OCR로 인식한 텍스트
 - **캡처 정보**: 캡처한 창의 제목. 브라우저(Chrome, Edge, Firefox) 화면을 캡처하면 해당 페이지 주소도 함께 저장하며, 이 주소는 PNG 파일의 메타데이터에도 기록될 수 있습니다.
 - **핀**: "다음 실행 때 열린 핀 다시 띄우기"가 켜져 있으면(새 설치 기본값) 앱을 끌 때 열려 있던 핀의 이미지와 원문 텍스트(복사한 텍스트·표·코드)를 앱 전용 폴더에 저장하고, 다음 실행 때 다시 띄웁니다. 이 설정을 끄면 저장한 핀을 바로 지웁니다.
 - **설정**: 사용자가 입력한 GitHub 토큰을 포함합니다. 토큰은 Windows 데이터 보호 API(DPAPI)로 현재 사용자 계정에 묶어 암호화해 저장합니다. 설정을 내보낼 때는 토큰을 제외합니다.
@@ -69,7 +69,7 @@ Microsoft Store 설치본의 설치와 업데이트는 Microsoft Store가 제공
 
 # MyCapture Privacy Policy
 
-Effective date: 2026-11-16
+Effective date: 2026-12-23
 
 MyCapture is a desktop app, distributed through the Microsoft Store, that captures, annotates, recognizes text in (OCR), translates and records the screen on your PC.
 
@@ -81,7 +81,7 @@ The MyCapture developer does not collect or receive your personal information, c
 
 The following stays on your PC and is not sent anywhere unless you use one of the network features below.
 
-- **Capture data**: captured images and recordings, thumbnails, annotations and edits, and text recognized by local OCR.
+- **Capture data**: captured images and recordings (including the sound your computer plays, if you turn on system audio recording), thumbnails, annotations and edits, and text recognized by local OCR.
 - **Capture details**: the title of the captured window. When you capture a browser page (Chrome, Edge, Firefox), its address is stored with the capture and may be written into the PNG metadata.
 - **Pins**: when "Reopen open pins at the next launch" is on (the default for new installations), the image and original text (copied text, tables or code) of each pin open at exit are saved in the app's package folder and reopened at the next launch. Turning the setting off deletes the saved pins right away.
 - **Settings**: including a GitHub token if you enter one. The token is encrypted with the Windows Data Protection API (DPAPI) for your user account and is left out when you export settings.
